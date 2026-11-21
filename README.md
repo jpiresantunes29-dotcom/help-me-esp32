@@ -15,9 +15,9 @@ A usuária segura um botão por 1 segundo. O dispositivo vibra e abre um pré-al
 
 ## Vídeo de contextualização
 
-**[Assistir ao vídeo de contextualização (58 s)](https://drive.google.com/file/d/1uBNcnztY9wLcF3GwKnJ3Ux2KRlkfrE1R/view?usp=drivesdk)**
+**[Assistir ao vídeo de contextualização (58 s, vertical)](https://drive.google.com/file/d/1uBNcnztY9wLcF3GwKnJ3Ux2KRlkfrE1R/view?usp=drivesdk)**
 
-Vídeo de contextualização gravado pela equipe em 16/11/2026 para abrir a apresentação final (slide "Vídeo contexto"). O arquivo também está em [docs/video-contexto](docs/video-contexto/video_contextualizacao.mp4).
+Vídeo de contextualização gravado pela equipe em 16/11/2026 para abrir a apresentação final (slide "Vídeo contexto"). Dois integrantes se alternam falando, com legendas, em ambientes do campus: apresentam o cenário dos casos de feminicídio no Brasil, citam a Lei Maria da Penha (2006) e introduzem o HELP ME e o acionamento da polícia. O arquivo também está em [docs/video-contexto](docs/video-contexto/video_contextualizacao.mp4).
 
 ## Vídeo de demonstração
 
